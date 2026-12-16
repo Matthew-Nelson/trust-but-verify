@@ -1,6 +1,6 @@
 # Reproduces the verification evidence from a clean clone.
 #
-# Needs: rustup (the toolchain is pinned in impls/api/rust-toolchain.toml), Node 22 + pnpm, uv (for
+# Needs: rustup (the toolchain is pinned in impls/api/rust-toolchain.toml), Node 26 + pnpm, uv (for
 # Schemathesis via uvx), cargo-audit, and a reachable Postgres on localhost:5432 whose PGUSER
 # (default: your login name) can create databases without a password prompt.
 # No HTTP(S)_PROXY / ALL_PROXY may be set (tools/lib.mjs refuses to run).
